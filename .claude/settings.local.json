@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(adb version *)",
+      "Read(//Users/huynhtanphat/Library/Android/**)",
+      "Read(//opt/homebrew/Caskroom/**)",
+      "Bash(export GRADLE_BIN=/Users/huynhtanphat/.gradle/wrapper/dists/gradle-8.9-bin/90cnw93cvbtalezasaz0blq0a/gradle-8.9/bin/gradle)",
+      "Bash(/Users/huynhtanphat/.gradle/wrapper/dists/gradle-8.9-bin/90cnw93cvbtalezasaz0blq0a/gradle-8.9/bin/gradle --version)",
+      "Bash(/Users/huynhtanphat/.gradle/wrapper/dists/gradle-8.9-bin/90cnw93cvbtalezasaz0blq0a/gradle-8.9/bin/gradle --no-daemon assembleDebug)"
+    ]
+  }
+}
